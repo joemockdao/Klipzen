@@ -40,7 +40,7 @@ Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want
 
 **Works with your AI agent:** ask Claude Code, Codex, OpenCode, or Antigravity for “a 30-second reel with subtitles” and watch the edit happen live in Klipzen. [Learn more ↓](#-edit-with-your-ai-agent-mac)
 
-![Klipzen editor](screenshots/editor.png)
+![Klipzen editor on the Mac: preview, Edit by Text panel with the video transcript, and full-width timeline](screenshots/editor.png)
 
 > [!NOTE]
 > **Free & ad-free:** Klipzen is a personal, independent project. No subscriptions, no watermarks, no ads, no account required.
