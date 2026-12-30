@@ -54,7 +54,7 @@ Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want
 ## 🔒 Trust & Security (Apple Notarized)
 
 * **Signed & Notarized**: Every release is signed with a valid Apple **Developer ID** and notarized by Apple's automated notary service, so it opens without security warnings on macOS.
-* **On-Device Processing**: Video composition and export run entirely through Apple's native AVFoundation — your clips are never uploaded anywhere. Automatic subtitles, subtitle translation, and voice translation also run on-device via Apple's Speech and Translation frameworks (macOS 26+ for translation on Mac).
+* **On-Device Processing**: Video composition and export run entirely through Apple's native AVFoundation — your video files are never uploaded anywhere. Translation also runs on-device via Apple's Translation framework (macOS 26+ on Mac). Speech recognition (subtitles, Edit by Text, filler words, voice translation) runs on-device whenever possible; if it isn't available, Klipzen may send the audio to Apple's speech recognition service, only after you allow Speech Recognition access.
 * **AI Agents Stay Local**: The AI agent connection is off until you switch it on. It only accepts connections from your own Mac (never from the network) and every request needs a secret key that only you can copy. Keep in mind that your agent may send what it reads from the project (for example a transcript or a preview frame) to its own AI service, under that service's terms.
 * **Closed-Source Notice**: This repository hosts precompiled releases only — the source code is private. Independent security audits are always welcome.
 
@@ -111,7 +111,7 @@ Add Fade, Cross Dissolve, Slide, Wipe, or Zoom transitions between clips, with a
 Drop in quick-start title, lower-third, subtitle, and badge presets, or fully customize text style and animation. Generate word-by-word animated captions (karaoke, pop, spotlight styles) automatically from speech. Titles and subtitles follow their scene when you cut, move, or speed up clips.
 
 ### 🗣️ Auto Subtitles, Translation & Voice Dubbing
-On-device speech recognition generates subtitles automatically from your video's audio. Translate subtitles into another language, or go further with **Voice Translation**: recognize the spoken audio, translate it, and generate a dubbed voiceover with natural-sounding voices — all without leaving the app.
+Speech recognition generates subtitles automatically from your video's audio, on-device whenever possible. Translate subtitles into another language, or go further with **Voice Translation**: recognize the spoken audio, translate it, and generate a dubbed voiceover with natural-sounding voices — all without leaving the app.
 
 ### 🖼️ Photos to Video
 Turn still photos into video clips with a smooth Ken Burns pan-and-zoom effect and crossfade transitions.
