@@ -36,7 +36,9 @@
 
 Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want to cut, style, and share a video in minutes. Import multiple clips, trim and reorder them, add filters, transitions, captions, and music, then export in vertical, square, or widescreen formats ready for social media — all running locally on your Mac.
 
-**New in 1.1:** edit your videos by talking to your own AI agent (Claude Code, Codex, OpenCode, or Antigravity). Ask for “a 30-second reel with subtitles” and watch the edit happen live in Klipzen. [Learn more ↓](#-edit-with-your-ai-agent-mac)
+**New in 1.2:** edit your video by editing its text. Klipzen turns the speech into a transcript: select a sentence, cut it, and the video follows. Plus automatic pause removal, cuts on the beat of the music, picture-in-picture, auto reframe, and a redesigned Mac editor. [See all features ↓](#-key-features)
+
+**Works with your AI agent:** ask Claude Code, Codex, OpenCode, or Antigravity for “a 30-second reel with subtitles” and watch the edit happen live in Klipzen. [Learn more ↓](#-edit-with-your-ai-agent-mac)
 
 ![Klipzen editor](screenshots/editor.png)
 
@@ -69,6 +71,7 @@ Klipzen can be driven by the AI agent you already use. Describe the video you wa
 **What you can ask for**
 * *“Make a 30-second vertical reel from this project with animated subtitles.”*
 * *“Remove the silences and the filler words, then add background music.”*
+* *“Find where I talk about the price and keep only that part.”*
 * *“Translate the subtitles into Spanish and dub the voice.”*
 * *“Add my logo in the corner and export for Instagram.”*
 * *“Review the project and tell me what to improve before exporting.”*
@@ -87,14 +90,25 @@ Klipzen can be driven by the AI agent you already use. Describe the video you wa
 ### 🎬 Timeline Editing
 Import multiple video clips from Photos, Files, or your library, arrange them on a multi-track timeline, and trim, split, reorder, or multi-select clips for batch actions (delete, mute, speed change). Full undo/redo history and autosave — pick up right where you left off.
 
+### 📝 Edit by Text
+Read your video as text: click a word to jump to it, select a sentence and cut it, or choose **Keep only this**. The timeline updates to match, and a single undo brings everything back. Open it with ⌥⌘T.
+
+### ⚡ Smart Editing
+* **Cut pauses**: find and remove silences, and optionally filler sounds (“um”, “uh”) and repeated words, in one step.
+* **Cut to the beat**: Klipzen finds the beat of your music and adjusts the clips so the cuts land on it.
+* **Auto reframe**: switch to a cropped format such as 9:16 with each clip centered on its subject, then drag the frame to adjust it by hand.
+
+### 🪟 Picture-in-Picture
+Place a second video on top of the main one for reactions, webcam shots, or before/after comparisons. Set its position, size, opacity, and volume.
+
 ### 🎨 Color Filters & Grading
-Apply one of 11 built-in cinematic presets (Cinematic, Vintage, Atmospheric, B&W, Faded, Cold, Warm, Drama, Chrome, Sunset, Matte), or fine-tune brightness, contrast, saturation, and more with manual color grading sliders.
+Apply one of 11 built-in cinematic presets (Cinematic, Vintage, Atmospheric, B&W, Faded, Cold, Warm, Drama, Chrome, Sunset, Matte), or fine-tune brightness, contrast, saturation, and more with manual color grading sliders. On the Mac, the controls sit beside the preview and the picture changes as you drag.
 
 ### ✂️ Transitions
 Add Fade, Cross Dissolve, Slide, Wipe, or Zoom transitions between clips, with adjustable duration — live preview included.
 
 ### 🔤 Titles & Animated Captions
-Drop in quick-start title, lower-third, subtitle, and badge presets, or fully customize text style and animation. Generate word-by-word animated captions (karaoke, pop, spotlight styles) automatically from speech.
+Drop in quick-start title, lower-third, subtitle, and badge presets, or fully customize text style and animation. Generate word-by-word animated captions (karaoke, pop, spotlight styles) automatically from speech. Titles and subtitles follow their scene when you cut, move, or speed up clips.
 
 ### 🗣️ Auto Subtitles, Translation & Voice Dubbing
 On-device speech recognition generates subtitles automatically from your video's audio. Translate subtitles into another language, or go further with **Voice Translation**: recognize the spoken audio, translate it, and generate a dubbed voiceover with natural-sounding voices — all without leaving the app.
@@ -112,7 +126,7 @@ Import background music, record a voiceover, generate text-to-speech narration, 
 Choose your canvas aspect ratio and background, then override it per export with one-tap presets for **TikTok/Reels (9:16)**, **Instagram (1:1)**, or **YouTube (16:9)** — without touching your original project.
 
 ### 🖥️ Built for the Mac
-Full menu bar commands with keyboard shortcuts, and drag & drop: drop videos or audio from Finder onto the editor, or onto the project list to start a new project.
+A full-width timeline with a resizable preview, fit-to-window and pinch zoom, and live scrubbing. Full menu bar commands and keyboard shortcuts: **Q** / **W** trim to the playhead, **⌘B** splits, **⌘D** duplicates, **,** / **.** step one frame, **⇧↑** / **⇧↓** jump between cuts. Drag & drop works too: drop videos or audio from Finder onto the editor, or onto the project list to start a new project.
 
 ### 📤 Flexible Export
 Export at Maximum Quality (HEVC/MOV), High Quality (1080p/MP4), or Standard Quality (720p/MP4), and save straight to your Mac or Photos library.
@@ -136,7 +150,7 @@ Export at Maximum Quality (HEVC/MOV), High Quality (1080p/MP4), or Standard Qual
 * **macOS 14.0** or later (macOS Sonoma and newer)
 * **macOS 26.0** or later is required for the automatic subtitle translation and voice translation features specifically — everything else in the app works from macOS 14.0 up.
 * **AI agent editing** requires one of the supported agents installed on the same Mac (see [Edit with Your AI Agent](#-edit-with-your-ai-agent-mac)). It is optional: the app works fully without it.
-* Klipzen will ask for **Photos** access to import and save videos, and for **Microphone** / **Speech Recognition** access only if you record a voiceover or generate automatic subtitles.
+* Klipzen will ask for **Photos** access to import and save videos, and for **Microphone** / **Speech Recognition** access only if you record a voiceover or use features that need them, such as automatic subtitles, Edit by Text, or filler word removal.
 
 ### Installation
 1. Download the latest `.dmg` from the [Latest Releases](https://github.com/joemockdao/Klipzen/releases/latest) page.
