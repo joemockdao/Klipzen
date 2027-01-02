@@ -36,9 +36,7 @@
 
 Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want to cut, style, and share a video in minutes. Import multiple clips, trim and reorder them, add filters, transitions, captions, and music, then export in vertical, square, or widescreen formats ready for social media — all running locally on your Mac.
 
-**New in 1.2:** edit your video by editing its text. Klipzen turns the speech into a transcript: select a sentence, cut it, and the video follows. Plus automatic pause removal, cuts on the beat of the music, picture-in-picture, auto reframe, and a redesigned Mac editor. [See all features ↓](#-key-features)
-
-**Latest update, 1.2.1:** music and voiceovers no longer disappear when you add a transition, blurred and gradient backgrounds now show up in the preview and in your exports, and images and picture-in-picture videos follow your clips. Recommended for everyone on 1.2.0. [Release notes →](https://github.com/joemockdao/Klipzen/releases/tag/v1.2.1)
+**Jump to:** [What's new](#-whats-new) · [How it works](#-how-it-works) · [Features](#-key-features) · [AI agents](#-edit-with-your-ai-agent-mac) · [Shortcuts](#️-keyboard-shortcuts) · [Install](#️-requirements--installation)
 
 **Works with your AI agent:** ask Claude Code, Codex, OpenCode, or Antigravity for “a 30-second reel with subtitles” and watch the edit happen live in Klipzen. [Learn more ↓](#-edit-with-your-ai-agent-mac)
 
@@ -50,6 +48,41 @@ Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want
 <p align="center">
   ⭐ If Klipzen is useful to you, <a href="https://github.com/joemockdao/Klipzen/stargazers">starring the repo</a> helps other people find it.
 </p>
+
+---
+
+## ✨ What's New
+
+### 1.2.2: exports you can trust
+* **Projects without sound now export.** Screen recordings, photo slideshows, and muted clips with no music used to fail.
+* **No more black flash at the cuts.** Some camera clips start a few milliseconds late, which left one black frame at the start of the video or at a cut.
+* **Colors stay true.** Adding a title, subtitle, or image no longer lightens the dark tones of the video, and HDR and standard clips can be mixed in the same project.
+* **The preview matches the export** when your clips have different resolutions.
+
+Recommended for everyone. [Release notes →](https://github.com/joemockdao/Klipzen/releases/tag/v1.2.2)
+
+### 1.2: a new way to edit
+* **Edit by Text**: cut the video by cutting its transcript.
+* **Smart editing**: remove pauses and filler words, cut on the beat of the music, reframe for vertical formats.
+* **Picture-in-picture**: place a second video on top of the main one.
+* **A redesigned Mac editor** with a full-width timeline, menu bar commands, and keyboard shortcuts.
+* **AI agents**: describe the edit you want and watch it happen on the timeline.
+
+---
+
+## 🎞️ How It Works
+
+Klipzen has one main screen: the preview at the top, the timeline below it, and the tools along the bottom. Everything you change shows up in the preview right away. One exception: while a color filter is on, the preview leaves out transitions and picture-in-picture videos; the exported video includes them.
+
+1. **Create a project.** Click **New** in the project list and give it a name, or just drop videos from Finder onto the list. Projects save themselves while you work, and **Resume last project** takes you back to where you left off.
+2. **Import your clips.** Click **Import** and choose videos from your photo library or from Files, then click an imported video to add it to the timeline. Choose **Photo** to turn still pictures into clips. Your original files are never modified.
+3. **Make the cut.** Drag the edges of a clip to trim it, press **⌘B** to split it at the playhead, and hold a clip, then drag it, to change the order. If people talk in the video, open the **Transcript** (⌥⌘T) and cut sentences instead of searching for them on the timeline. **Cut pauses** removes the silences for you.
+4. **Give it a look.** Select a clip and add a color filter, adjust the colors by hand, add a transition to the next clip, change the speed from 0.25x to 4x, or blur a face.
+5. **Add words and sound.** Add titles, automatic subtitles, or animated captions. Import music, record a voiceover, or have a text read aloud. Music can lower itself while someone is speaking.
+6. **Pick the format.** In **Canvas**, choose 16:9, 9:16, 1:1, or 4:3, and what fills the empty space around your clips: the clip itself, blurred, a gradient, or a color.
+7. **Export.** Press ⌘E, choose the format and the quality, and save the video to your Mac or to Photos.
+
+Changed your mind? **⌘Z** undoes each step, including the automatic edits. The built-in **Guide** explains each feature step by step and can be searched.
 
 ---
 
@@ -83,6 +116,15 @@ Klipzen can be driven by the AI agent you already use. Describe the video you wa
 2. Pick your agent, click **Copy command**, and paste it once in Terminal (for Codex, **Copy configuration** and paste it into its config file). The panel shows a green check when the agent connects.
 3. Open your agent and ask for an edit. Keep Klipzen open while it works.
 
+**What the agent can do**
+* **Find the material**: search your Photos library and your music folder, look at the clips, and read the transcript to pick the best moments.
+* **Edit**: cut, reorder, remove pauses, cut to the beat, reframe, blur faces and plates, and add titles, captions, music, voiceovers, images, and picture-in-picture videos.
+* **Keep your style**: save your font, colors, and logo once in the **brand kit**, and the agent applies them to any project.
+* **Try alternatives safely**: it can save a checkpoint before a big change and go back to it.
+* **Check and deliver**: it reviews the project for problems such as unreadable texts or music that stops abruptly, exports several formats in one go, and creates a cover image.
+
+**You stay in control:** a banner shows when the agent is working, with a **Stop** button. Deleting a project always asks for your confirmation.
+
 **Supported agents:** [Claude Code](https://claude.com/product/claude-code), [Codex](https://github.com/openai/codex), [OpenCode](https://opencode.ai), and [Antigravity](https://antigravity.google). The agent itself (and any account or subscription it requires) is not part of Klipzen.
 
 ---
@@ -93,7 +135,7 @@ Klipzen can be driven by the AI agent you already use. Describe the video you wa
 Import multiple video clips from Photos, Files, or your library, arrange them on a multi-track timeline, and trim, split, reorder, or multi-select clips for batch actions (delete, mute, speed change). Full undo/redo history and autosave — pick up right where you left off.
 
 ### 📝 Edit by Text
-Read your video as text: click a word to jump to it, select a sentence and cut it, or choose **Keep only this**. The timeline updates to match, and a single undo brings everything back. Open it with ⌥⌘T.
+Read your video as text: click a word to jump to it, select a sentence and cut it, or choose **Keep only this** to turn the best part into a highlight. The timeline updates to match, and a single undo brings everything back. Open it with ⌥⌘T, choose the spoken language, and click **Transcribe the speech**.
 
 ### ⚡ Smart Editing
 * **Cut pauses**: find and remove silences, and optionally filler sounds (“um”, “uh”) and repeated words, in one step.
@@ -101,7 +143,7 @@ Read your video as text: click a word to jump to it, select a sentence and cut i
 * **Auto reframe**: switch to a cropped format such as 9:16 with each clip centered on its subject, then drag the frame to adjust it by hand.
 
 ### 🪟 Picture-in-Picture
-Place a second video on top of the main one for reactions, webcam shots, or before/after comparisons. Set its position, size, opacity, and volume. It stays with its scene when you cut, move, or speed up clips, and your AI agent can add it for you.
+Click **Overlay** to place a second video on top of the main one for reactions, webcam shots, or before/after comparisons. Set its position, size, opacity, and volume. It stays with its scene when you cut, move, or speed up clips, and your AI agent can add it for you.
 
 ### 🎨 Color Filters & Grading
 Apply one of 11 built-in cinematic presets (Cinematic, Vintage, Atmospheric, B&W, Faded, Cold, Warm, Drama, Chrome, Sunset, Matte), or fine-tune brightness, contrast, saturation, and more with manual color grading sliders. On the Mac, the controls sit beside the preview and the picture changes as you drag.
@@ -128,10 +170,40 @@ Import background music, record a voiceover, generate text-to-speech narration, 
 Choose your canvas aspect ratio and fill the empty space around a clip with its own blurred picture, a gradient, or a solid color. Then override it per export with one-tap presets for **TikTok/Reels (9:16)**, **Instagram (1:1)**, or **YouTube (16:9)** — without touching your original project.
 
 ### 🖥️ Built for the Mac
-A full-width timeline with a resizable preview, fit-to-window and pinch zoom, and live scrubbing. Full menu bar commands and keyboard shortcuts: **Q** / **W** trim to the playhead, **⌘B** splits, **⌘D** duplicates, **,** / **.** step one frame, **⇧↑** / **⇧↓** jump between cuts. Drag & drop works too: drop videos or audio from Finder onto the editor, or onto the project list to start a new project.
+A full-width timeline with a resizable preview, fit-to-window and pinch zoom, and live scrubbing. Full menu bar commands and [keyboard shortcuts](#️-keyboard-shortcuts). Drag & drop works too: drop videos or audio from Finder onto the editor, or onto the project list to start a new project.
 
 ### 📤 Flexible Export
-Export at Maximum Quality (HEVC/MOV), High Quality (1080p/MP4), or Standard Quality (720p/MP4), and save straight to your Mac or Photos library.
+
+| Quality | Format | Best for |
+|---|---|---|
+| **Maximum Quality** | HEVC, MOV | Archiving, YouTube, further editing |
+| **High Quality** | 1080p, MP4 | Most social platforms |
+| **Standard Quality** | 720p, MP4 | Small files, quick sharing |
+
+Save straight to your Mac or to your Photos library.
+
+**About HDR:** Maximum Quality keeps the HDR of your clips. If the project uses titles, subtitles, images, color filters, color grading, or blur, the video is exported in standard range (SDR) instead, so the colors stay right.
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Keys | Action |
+|---|---|
+| **Space** | Play or pause |
+| **⌘B** | Split the clip at the playhead |
+| **Q** / **W** | Trim the start / end of the clip to the playhead |
+| **⌘D** | Duplicate the clip |
+| **Delete** | Remove the selected clip |
+| **M** | Mute or unmute the clip |
+| **,** / **.** | One frame back / forward |
+| **⇧←** / **⇧→** | One second back / forward |
+| **⇧↑** / **⇧↓** | Previous / next cut |
+| **⌥⌘T** | Show or hide Edit by Text |
+| **⌘+** / **⌘−** | Zoom the timeline in / out |
+| **⌘I** / **⇧⌘I** | Import video / audio |
+| **⌘E** | Export |
+| **⌘Z** / **⇧⌘Z** | Undo / redo |
 
 ---
 
