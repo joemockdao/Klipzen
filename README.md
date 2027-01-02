@@ -53,13 +53,18 @@ Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want
 
 ## ✨ What's New
 
-### 1.2.2: exports you can trust
-* **Projects without sound now export.** Screen recordings, photo slideshows, and muted clips with no music used to fail.
-* **No more black flash at the cuts.** Some camera clips start a few milliseconds late, which left one black frame at the start of the video or at a cut.
-* **Colors stay true.** Adding a title, subtitle, or image no longer lightens the dark tones of the video, and HDR and standard clips can be mixed in the same project.
-* **The preview matches the export** when your clips have different resolutions.
+### 1.2.3: sound in sync, smarter tools
+* **Sound stays in sync at any speed.** Clips sped up or slowed down no longer leave the sound behind the picture.
+* **Transitions fit short clips.** A transition longer than the clips around it used to make the export fail; now it is shortened to fit.
+* **Warm, Cold, and Sunset filters fixed.** They were swapped. Projects that already use them will look different.
+* **Cleaner cuts in Edit by Text**, even when a sentence ends with a number.
+* **Better translation and dubbing.** Whole sentences are translated instead of a few words at a time, and voices dubbed by an AI agent no longer overlap.
+* **Cut to the beat is exact**, so the cuts stay on the music through the whole song.
 
-Recommended for everyone. [Release notes →](https://github.com/joemockdao/Klipzen/releases/tag/v1.2.2)
+Recommended for everyone. [Release notes →](https://github.com/joemockdao/Klipzen/releases/tag/v1.2.3)
+
+### 1.2.2: exports you can trust
+* Projects without sound can be exported, with no black flashes at the cuts and true colors under titles and images. [Release notes →](https://github.com/joemockdao/Klipzen/releases/tag/v1.2.2)
 
 ### 1.2: a new way to edit
 * **Edit by Text**: cut the video by cutting its transcript.
@@ -77,7 +82,7 @@ Klipzen has one main screen: the preview at the top, the timeline below it, and 
 1. **Create a project.** Click **New** in the project list and give it a name, or just drop videos from Finder onto the list. Projects save themselves while you work, and **Resume last project** takes you back to where you left off.
 2. **Import your clips.** Click **Import** and choose videos from your photo library or from Files, then click an imported video to add it to the timeline. Choose **Photo** to turn still pictures into clips. Your original files are never modified.
 3. **Make the cut.** Drag the edges of a clip to trim it, press **⌘B** to split it at the playhead, and hold a clip, then drag it, to change the order. If people talk in the video, open the **Transcript** (⌥⌘T) and cut sentences instead of searching for them on the timeline. **Cut pauses** removes the silences for you.
-4. **Give it a look.** Select a clip and add a color filter, adjust the colors by hand, add a transition to the next clip, change the speed from 0.25x to 4x, or blur a face.
+4. **Give it a look.** Select a clip and add a color filter, adjust the colors by hand, add a transition to the next clip, change the speed from 0.25x to 4x (voices keep their natural pitch), or blur a face.
 5. **Add words and sound.** Add titles, automatic subtitles, or animated captions. Import music, record a voiceover, or have a text read aloud. Music can lower itself while someone is speaking.
 6. **Pick the format.** In **Canvas**, choose 16:9, 9:16, 1:1, or 4:3, and what fills the empty space around your clips: the clip itself, blurred, a gradient, or a color.
 7. **Export.** Press ⌘E, choose the format and the quality, and save the video to your Mac or to Photos.
@@ -139,7 +144,7 @@ Read your video as text: click a word to jump to it, select a sentence and cut i
 
 ### ⚡ Smart Editing
 * **Cut pauses**: find and remove silences, and optionally filler sounds (“um”, “uh”) and repeated words, in one step.
-* **Cut to the beat**: Klipzen finds the beat of your music and adjusts the clips so the cuts land on it.
+* **Cut to the beat**: Klipzen finds the exact tempo of your music and adjusts the clips so the cuts land on it.
 * **Auto reframe**: switch to a cropped format such as 9:16 with each clip centered on its subject, then drag the frame to adjust it by hand.
 
 ### 🪟 Picture-in-Picture
@@ -149,13 +154,13 @@ Click **Overlay** to place a second video on top of the main one for reactions, 
 Apply one of 11 built-in cinematic presets (Cinematic, Vintage, Atmospheric, B&W, Faded, Cold, Warm, Drama, Chrome, Sunset, Matte), or fine-tune brightness, contrast, saturation, and more with manual color grading sliders. On the Mac, the controls sit beside the preview and the picture changes as you drag.
 
 ### ✂️ Transitions
-Add Fade, Cross Dissolve, Slide, Wipe, or Zoom transitions between clips, with adjustable duration — live preview included. Backgrounds and color filters blend smoothly from one clip to the next in the exported video.
+Add Fade, Cross Dissolve, Slide, Wipe, or Zoom transitions between clips, with adjustable duration — live preview included. On very short clips, the transition is shortened to fit. Backgrounds and color filters blend smoothly from one clip to the next in the exported video.
 
 ### 🔤 Titles & Animated Captions
 Drop in quick-start title, lower-third, subtitle, and badge presets, or fully customize text style and animation. Generate word-by-word animated captions (karaoke, pop, spotlight styles) automatically from speech. Titles, subtitles, and images follow their scene when you cut, move, or speed up clips.
 
 ### 🗣️ Auto Subtitles, Translation & Voice Dubbing
-Speech recognition generates subtitles automatically from your video's audio, on-device whenever possible. Translate subtitles into another language, or go further with **Voice Translation**: recognize the spoken audio, translate it, and generate a dubbed voiceover with natural-sounding voices — all without leaving the app.
+Speech recognition generates subtitles automatically from your video's audio, on-device whenever possible. Translate subtitles into another language, sentence by sentence and with their timing kept, or go further with **Voice Translation**: recognize the spoken audio, translate it, and generate a dubbed voiceover with natural-sounding voices — all without leaving the app.
 
 ### 🖼️ Photos to Video
 Turn still photos into video clips with a smooth Ken Burns pan-and-zoom effect and crossfade transitions.
