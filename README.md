@@ -38,6 +38,8 @@ Klipzen is a fast, native SwiftUI video editor for Mac, made for people who want
 
 **New in 1.2:** edit your video by editing its text. Klipzen turns the speech into a transcript: select a sentence, cut it, and the video follows. Plus automatic pause removal, cuts on the beat of the music, picture-in-picture, auto reframe, and a redesigned Mac editor. [See all features ↓](#-key-features)
 
+**Latest update, 1.2.1:** music and voiceovers no longer disappear when you add a transition, blurred and gradient backgrounds now show up in the preview and in your exports, and images and picture-in-picture videos follow your clips. Recommended for everyone on 1.2.0. [Release notes →](https://github.com/joemockdao/Klipzen/releases/tag/v1.2.1)
+
 **Works with your AI agent:** ask Claude Code, Codex, OpenCode, or Antigravity for “a 30-second reel with subtitles” and watch the edit happen live in Klipzen. [Learn more ↓](#-edit-with-your-ai-agent-mac)
 
 ![Klipzen editor on the Mac: preview, Edit by Text panel with the video transcript, and full-width timeline](screenshots/editor.png)
@@ -99,16 +101,16 @@ Read your video as text: click a word to jump to it, select a sentence and cut i
 * **Auto reframe**: switch to a cropped format such as 9:16 with each clip centered on its subject, then drag the frame to adjust it by hand.
 
 ### 🪟 Picture-in-Picture
-Place a second video on top of the main one for reactions, webcam shots, or before/after comparisons. Set its position, size, opacity, and volume.
+Place a second video on top of the main one for reactions, webcam shots, or before/after comparisons. Set its position, size, opacity, and volume. It stays with its scene when you cut, move, or speed up clips, and your AI agent can add it for you.
 
 ### 🎨 Color Filters & Grading
 Apply one of 11 built-in cinematic presets (Cinematic, Vintage, Atmospheric, B&W, Faded, Cold, Warm, Drama, Chrome, Sunset, Matte), or fine-tune brightness, contrast, saturation, and more with manual color grading sliders. On the Mac, the controls sit beside the preview and the picture changes as you drag.
 
 ### ✂️ Transitions
-Add Fade, Cross Dissolve, Slide, Wipe, or Zoom transitions between clips, with adjustable duration — live preview included.
+Add Fade, Cross Dissolve, Slide, Wipe, or Zoom transitions between clips, with adjustable duration — live preview included. Backgrounds and color filters blend smoothly from one clip to the next in the exported video.
 
 ### 🔤 Titles & Animated Captions
-Drop in quick-start title, lower-third, subtitle, and badge presets, or fully customize text style and animation. Generate word-by-word animated captions (karaoke, pop, spotlight styles) automatically from speech. Titles and subtitles follow their scene when you cut, move, or speed up clips.
+Drop in quick-start title, lower-third, subtitle, and badge presets, or fully customize text style and animation. Generate word-by-word animated captions (karaoke, pop, spotlight styles) automatically from speech. Titles, subtitles, and images follow their scene when you cut, move, or speed up clips.
 
 ### 🗣️ Auto Subtitles, Translation & Voice Dubbing
 Speech recognition generates subtitles automatically from your video's audio, on-device whenever possible. Translate subtitles into another language, or go further with **Voice Translation**: recognize the spoken audio, translate it, and generate a dubbed voiceover with natural-sounding voices — all without leaving the app.
@@ -123,7 +125,7 @@ Automatically track and blur faces or license plates across a clip to protect pr
 Import background music, record a voiceover, generate text-to-speech narration, fine-tune fade in/out, and duck music automatically under dialogue. Waveform preview included.
 
 ### 📐 Canvas & Aspect Ratio
-Choose your canvas aspect ratio and background, then override it per export with one-tap presets for **TikTok/Reels (9:16)**, **Instagram (1:1)**, or **YouTube (16:9)** — without touching your original project.
+Choose your canvas aspect ratio and fill the empty space around a clip with its own blurred picture, a gradient, or a solid color. Then override it per export with one-tap presets for **TikTok/Reels (9:16)**, **Instagram (1:1)**, or **YouTube (16:9)** — without touching your original project.
 
 ### 🖥️ Built for the Mac
 A full-width timeline with a resizable preview, fit-to-window and pinch zoom, and live scrubbing. Full menu bar commands and keyboard shortcuts: **Q** / **W** trim to the playhead, **⌘B** splits, **⌘D** duplicates, **,** / **.** step one frame, **⇧↑** / **⇧↓** jump between cuts. Drag & drop works too: drop videos or audio from Finder onto the editor, or onto the project list to start a new project.
@@ -156,6 +158,8 @@ Export at Maximum Quality (HEVC/MOV), High Quality (1080p/MP4), or Standard Qual
 1. Download the latest `.dmg` from the [Latest Releases](https://github.com/joemockdao/Klipzen/releases/latest) page.
 2. Open the DMG file and drag **Klipzen** into your **Applications** folder.
 3. Launch the app and grant permissions when prompted.
+
+**Updating from an earlier version:** replace the app in your Applications folder. On first launch, Klipzen moves the media files of your projects from your Documents folder to its own folder (`~/Library/Application Support/JoeVideoEdit`), so they are no longer uploaded to iCloud Drive. Once they have moved, versions up to 1.2.0 can't find them, so going back to an older version is not recommended.
 
 ---
 
